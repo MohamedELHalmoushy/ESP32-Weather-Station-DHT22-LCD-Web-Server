@@ -14,14 +14,6 @@
   <img src="https://img.shields.io/badge/DHT22-FF6600?style=for-the-badge&logo=temperature&logoColor=white" />
   <img src="https://img.shields.io/badge/LiquidCrystal-I2C-0076A8?style=for-the-badge&logo=lcd&logoColor=white" />
 </p>
-
----
-## 🚀 How to Use
-
-1. Clone this repository:
-
-```bash
-git clone https://github.com/YourUsername/ESP32-Weather-Station-DHT22-LCD-Web-Server.git
 ---
 
 ## 🔹 Project Overview
@@ -63,3 +55,12 @@ Users can connect to the ESP32 over WiFi and **monitor real-time environmental d
 
 ---
 If you like this project, give it a ⭐ on GitHub!
+
+---
+## 🚀 How to Use
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/YourUsername/ESP32-Weather-Station-DHT22-LCD-Web-Server.git
+---
